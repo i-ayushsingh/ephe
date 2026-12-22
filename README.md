@@ -16,11 +16,11 @@ Can't scan the QR? Click **copy link** on the desktop to send the mobile URL.
 
 ## Screenshots
 
-| Waiting for phone | Connected & syncing |
-|---|---|
-| ![ephe desktop waiting for a phone to connect](screenshots/desktop-waiting.png) | ![ephe desktop connected to a phone and syncing text](screenshots/desktop-connected.png) |
+| Waiting for phone | Mobile view | Connected & syncing |
+|:---:|:---:|:---:|
+| ![ephe desktop waiting for a phone to connect](screenshots/desktop-waiting.png) | <img src="screenshots/mobile-connected.png" alt="ephe mobile view connected and syncing text" width="190"> | ![ephe desktop connected to a phone and syncing text](screenshots/desktop-connected.png) |
 
-<sub>Note: Local IP addresses, session tokens, and QR codes in these screenshots have been replaced with safe placeholders. The QR code links to this repository.</sub>
+<sub>Note: Local IP addresses, session tokens, QR codes, and browser/phone status bars in these screenshots have been removed or replaced with safe placeholders. The QR code links to this repository.</sub>
 
 ## Quick start
 
